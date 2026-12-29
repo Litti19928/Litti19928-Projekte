@@ -1,0 +1,26 @@
+# Amazon Prime Video Werbe-/Tracking-Domains (keine Werbespots im Video)
+# Warnung: Blockierung kann Wiedergabefehler verursachen, bei Problemen bitte zur Allowlist hinzufügen
+
+# Amazon Werbenetzwerk
+amazon-adsystem.com
+aax-us-iad.amazon.com
+aan.amazon.com
+aaxads.com
+
+# Amazon eigene Werbe-/Tracking-Domains
+fls-na.amazon.com
+fls-eu.amazon.de
+device-metrics-us-2.amazon.com
+unagi.amazon.com
+unagi-eu.amazon.com
+sponsored-ads.amazon.com
+sponsored-ads-eu.amazon.com
+
+# Prime Video-bezogen (Vorsicht: einige sind für die Wiedergabe unerlässlich)
+atv-ps.amazon.com
+avodmp4s3ww-a.akamaihd.net
+d1v5ir2lpwr8os.cloudfront.net
+d22qjgkvxw22r6.cloudfront.net
+d25xi40x97liuc.cloudfront.net
+d27xxe7juh1us6.cloudfront.net
+dmqdd6hw24ucf.cloudfront.net
