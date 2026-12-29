@@ -8,13 +8,13 @@ data-c33ac4a00e.rtlplus.de
 # Werbe-/Tracking-Drittanbieter, die von RTL+ verwendet werden
 hit.gemius.pl
 gemhu.adoclean.pl
-tealium.com
-doubleclick.net
-google.com
-google.hu
-facebook.com
+# tealium.com
+# doubleclick.net
+# google.com
+# google.hu
+# facebook.com
 
 # Allgemeine Werbe-/Tracking-Domains (können auch RTL+ betreffen)
-conviva.com
+# conviva.com
 moatads.com
 scorecardresearch.com
