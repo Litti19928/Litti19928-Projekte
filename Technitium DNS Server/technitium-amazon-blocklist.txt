@@ -1,0 +1,17 @@
+# --- Werbenetzwerk-Logik ---
+amazon-adsystem.com
+s.amazon-adsystem.com
+aax-us-iad.amazon.com
+aan.amazon.com
+gateway.prod.us-east-1.forester.a2z.com
+endpoint.prod.us-east-1.forester.a2z.com
+
+# --- Tracking & Analytics ---
+fls-na.amazon.com
+fls-eu.amazon.de
+control.kochava.com
+device-metrics-us-2.amazon.com
+
+# --- Amazon-Inhalte & Speicher ---
+s3.amazonaws.com
+s3-1.amazonaws.com
