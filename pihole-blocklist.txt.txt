@@ -66,6 +66,10 @@ adnxs.com
 criteo.com
 smartadserver.com
 pubmatic.com
-
+||cws.conviva.com^
+||ads.digital.disneyadvertising.com^
+*.ads.digital.disneyadvertising.com
+beacons.digital.disneyadvertising.com
+ad.doubleclick.net
 
 
