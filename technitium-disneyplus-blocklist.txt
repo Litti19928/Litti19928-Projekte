@@ -1,0 +1,20 @@
+# Disney+ Werbe- und Tracking-Domains (reine Domains, Technitium-kompatibel)
+ads.digital.disneyadvertising.com
+beacons.digital.disneyadvertising.com
+cws.conviva.com
+
+# Allgemeine Werbenetzwerke (können auch Disney+ betreffen)
+ad.doubleclick.net
+pubads.g.doubleclick.net
+doubleclick.net
+googlesyndication.com
+googleadservices.com
+adnxs.com
+criteo.com
+smartadserver.com
+pubmatic.com
+
+# Tracking / Analyse
+vaillant.demdex.net
+vaillant.tt.omtrdc.net
+self.events.data.microsoft.com
