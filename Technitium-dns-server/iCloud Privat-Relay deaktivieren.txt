@@ -1,0 +1,8 @@
+# iCloud Privat-Relay deaktivieren (damit Technitium-DNS-Filterung wirksam wird)
+# Blockiert die Apple-Mask-Domains -> iPhone deaktiviert Privat-Relay automatisch in diesem WLAN
+
+mask.icloud.com
+mask-h2.icloud.com
+
+# Optional: nur blockieren, wenn keine Siri/Mail-Probleme auftreten
+# mask-api.icloud.com
